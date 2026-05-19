@@ -1,6 +1,6 @@
 # sonda-releases
 
-Binarios publicos do Sonda. Codigo-fonte privado em [LucasCalazans/sonda](https://github.com/LucasCalazans/sonda).
+Binarios publicos do Sonda.
 
 Cada release tem dois assets:
 - `sonda-setup-x64.exe` -- nome estavel (landing aponta pra esse via /latest/download/).
